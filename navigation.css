@@ -1,0 +1,93 @@
+/* The language switch uses the same neutral treatment in both directions. */
+#pageHeader .site-language {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 40px;
+    padding: 0 12px;
+    margin: 0 6px;
+    border: 1px solid #d9dce1;
+    border-radius: 5px;
+    background: white;
+    color: #343641;
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+    vertical-align: middle;
+}
+#pageHeader .site-language:hover {
+    border-color: #9d9ea7;
+    background: #f6f6f8;
+}
+#pageHeader .site-language:focus-visible {
+    outline: 2px solid #b00050;
+    outline-offset: 2px;
+}
+#pageHeader .desktop a.slave {
+    min-width: 80px;
+    margin-inline: 6px;
+    padding-inline: 10px;
+}
+#pageHeader .pwa nav.title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(6px, 3vw, 20px);
+    min-width: 0;
+    padding: 0;
+}
+#pageHeader .pwa nav.title a {
+    display: inline-flex;
+    align-items: center;
+    font-size: 14px;
+    min-height: 40px;
+}
+#pageHeader .pwa nav.title .site-language {
+    margin: 0;
+    padding-inline: 9px;
+    min-height: 34px;
+}
+@media (max-width: 360px) {
+    #pageHeader .pwa nav.title { gap: 6px; }
+    #pageHeader .pwa nav.title a { font-size: 12px; }
+    #pageHeader .pwa nav.title .site-language { padding-inline: 5px; }
+}
+
+/* Sales channels and features are informational cards. */
+#jibresChannel div.channel {
+    cursor: default;
+    transition: none;
+    transform: none;
+    box-shadow: 0 10px 26px -6px rgba(35, 42, 70, .16);
+}
+#jibresChannel div.channel:hover h2 { margin: 0 0 10px; }
+#jibresFeatures .feature {
+    position: relative;
+    height: 100%;
+    margin: 0 5px;
+    padding: 50px 25px 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 10px 26px -6px rgba(35, 42, 70, .16);
+}
+#jibresFeatures .feature i {
+    position: absolute;
+    top: -35px;
+    width: 70px;
+    height: 70px;
+    padding: 20px;
+    border: 1px solid #dfeafd;
+    border-radius: 50%;
+    color: #4a5565;
+    background: white;
+    text-align: center;
+}
+
+#homeLanding .home-story,
+#keepitsimple .home-story {
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+#homeLanding .home-story:hover,
+#keepitsimple .home-story:hover { text-decoration-thickness: 2px; }
