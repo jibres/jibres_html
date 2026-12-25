@@ -8,7 +8,6 @@
 >
     <head>
         <meta charset="UTF-8" />
-        <base href="https://jibres.com" />
         <title>Recovery Password | Jibres</title>
         <meta
             content="If forget your password, Please enter new password. after pass verification your new password is usable."
@@ -103,13 +102,14 @@
             content="https://jibres.com/cdn/favicons/browserconfig.xml?j=2"
             name="msapplication-config"
         />
-        <link href="https://jibres.com/team" rel="author" />
+        <link href="/team/" rel="author" />
         <link href="https://jibres.com/cdn" rel="preconnect" />
         <link
             href="https://jibres.com/cdn/css/siftal-v3.min.css?1677088095"
             rel="preload stylesheet"
             as="style"
         />
+        <link rel="stylesheet" href="/navigation.css" />
     </head>
     <body
         data-env="Jibres"
@@ -118,8 +118,9 @@
         data-preload
     >
         <header id="pageHeader" data-xhr="pageHeader" data-scroll>
+            <div class="desktop"><nav style="padding: 16px; text-align: center"><a href="/about/">About</a> <a href="/contact/">Contact</a> <a class="site-language" href="/fa/enter/pass/recovery/" hreflang="fa" lang="fa" dir="rtl">فارسی</a></nav></div>
             <div class="pwa">
-                <a class="square minor back" href="https://jibres.com/enter"
+                <a class="square minor back" href="/"
                     ><svg
                         viewBox="0 0 20 20"
                         xmlns="http://www.w3.org/2000/svg"
@@ -129,7 +130,7 @@
                             fill="#5C5F62"
                         /></svg
                 ></a>
-                <div class="title">Recovery Password</div>
+                <nav class="title"><a href="/about/">About</a> <a href="/contact/">Contact</a> <a class="site-language" href="/fa/enter/pass/recovery/" hreflang="fa" lang="fa" dir="rtl">فارسی</a></nav>
             </div>
         </header>
         <div id="pageCenter" data-xhr="pageCenter">
@@ -137,7 +138,7 @@
             <main id="pageContent" data-xhr="pageContent">
                 <section id="enterBox">
                     <h1 class="logo">
-                        <a href="https://jibres.com"
+                        <a href="/"
                             ><img
                                 src="https://jibres.com/cdn/logo/icon/svg/Jibres-Logo-icon.svg"
                                 alt="Jibres"
@@ -207,10 +208,10 @@
                         <div class="flex" id="erecovery">
                             <button type="submit">Recovery password</button>
                         </div>
-                        <a class="link" href="https://jibres.com/enter/pass"
+                        <a class="link" href="/enter/pass/"
                             >Remembered your password?</a
                         >
-                        <a class="c link" href="https://jibres.com/enter"
+                        <a class="c link" href="/enter/"
                             >Restart with new mobile</a
                         >
                         <div class="hide">
