@@ -83,11 +83,9 @@
     text-align: center;
 }
 
-#homeLanding .home-story,
 #keepitsimple .home-story {
     color: inherit;
     text-decoration: underline;
     text-underline-offset: 4px;
 }
-#homeLanding .home-story:hover,
 #keepitsimple .home-story:hover { text-decoration-thickness: 2px; }
